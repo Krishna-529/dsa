@@ -1,0 +1,12 @@
+
+void find_smallest_prime_factor(vector<int>& spf){
+    for(int i=2; i<=N; i++) spf[i]=i;
+
+    for(ll i=2; i*1LL*i<=N; i++){
+        if(spf[i] == i){
+            for(ll j=i*1LL*i; j<=N; j+=i){
+                if(spf[j] == j) spf[i] = i; 
+            }
+        }
+    }
+}

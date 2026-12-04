@@ -1,0 +1,7 @@
+void int_to_bin(int n, vector<int> &bin){
+    bin.assign(32, 0);
+    rep0(i, 32){
+        if(n&1) bin[i] = 1;
+        n = (n>>1);
+    }
+}
